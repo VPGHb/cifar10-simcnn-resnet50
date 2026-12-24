@@ -61,9 +61,7 @@ I only have one completed run per setting. The two architectures differ in size,
 3. Run setup and any complete model section. Keras downloads the data and, for ResNet50, the pretrained weights. Each section starts a fresh model.
 4. Save `runs/` before disconnecting. The new evaluation cells write a confusion matrix, precision, recall, F1 and example predictions including mistakes. The original exports contained aggregate metrics only. These additional outputs belong to your new run.
 
-## References and code origins
-
-I adapted Kiran Balagani’s supplied `simcnn.py` and `resnetk.py` examples. My SimCNN version omits batch normalization. I used AI assistance to organize the experiments, code and documentation.
+## References
 
 - [CIFAR-10, Krizhevsky, Nair and Hinton](https://www.cs.toronto.edu/~kriz/cifar.html)
 - [He et al., Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
